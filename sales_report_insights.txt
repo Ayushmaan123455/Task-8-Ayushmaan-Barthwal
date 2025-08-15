@@ -1,0 +1,6 @@
+Sales Report Insights:
+
+1. Total sales reached 107.36K, generating a total profit of 20.76K across all categories.
+2. The South region outperformed all others, contributing the highest profit of nearly 8K, while East and West regions reported the lowest profits (~4K each).
+3. Office Supplies emerged as the most profitable category (39.5% share), followed by Furniture (35.0%) and Technology (25.5%).
+4. Monthly sales peaked significantly in September, surpassing 14K, indicating a strong seasonal demand during this period.
